@@ -4,6 +4,8 @@ public class Question {
 
     public static void main(String[] args) {
 
+        // Application01
+
         int a=20;
         int b=30;
 
@@ -12,6 +14,15 @@ public class Question {
         System.out.println("곱하기 결과 : " + (a*b));
         System.out.println("나누기한 몫 : " + (a/b));
         System.out.println("나누기한 나머지 : " + (a%b));
+
+        // Application02
+
+        double 너비 = 12.5;
+        double 높이 = 36.4;
+
+        System.out.println("넓이 : " + (너비*높이));
+        System.out.println("둘레 : " + (너비+높이)*2);
+
 
 
 
